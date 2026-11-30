@@ -1,0 +1,1939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bagage | BSG-5000 Luxury Bags, Travel & Footwear Flagship</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* =========================================================================
+       5 PERSISTENT LUXURY & PERFORMANCE THEMES (CSS CUSTOM PROPERTIES)
+       ========================================================================= */
+    :root, [data-theme="light-luxury"] {
+      --bg-primary: #faf8f5;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f2ede4;
+      --text-primary: #181512;
+      --text-secondary: #5c5349;
+      --text-muted: #968c80;
+      --accent: #b8860b;
+      --accent-hover: #9a6f08;
+      --accent-contrast: #ffffff;
+      --accent-soft: rgba(184, 134, 11, 0.12);
+      --border-color: #e6dfd3;
+      --shadow-card: 0 12px 30px -8px rgba(24, 21, 18, 0.07);
+      --card-grad: linear-gradient(135deg, #1c1917 0%, #292524 55%, #b8860b 145%);
+    }
+
+    [data-theme="obsidian-dark"] {
+      --bg-primary: #0a0b0d;
+      --bg-secondary: #121316;
+      --bg-tertiary: #1c1e24;
+      --text-primary: #f9fafb;
+      --text-secondary: #d1d5db;
+      --text-muted: #6b7280;
+      --accent: #d1d5db;
+      --accent-hover: #ffffff;
+      --accent-contrast: #0a0b0d;
+      --accent-soft: rgba(209, 213, 219, 0.14);
+      --border-color: #262932;
+      --shadow-card: 0 14px 34px -6px rgba(0, 0, 0, 0.65);
+      --card-grad: linear-gradient(135deg, #090a0c 0%, #1f2229 55%, #6b7280 145%);
+    }
+
+    [data-theme="midnight-navy"] {
+      --bg-primary: #0b132b;
+      --bg-secondary: #1c2541;
+      --bg-tertiary: #283559;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #7c8db5;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --accent-contrast: #0b132b;
+      --accent-soft: rgba(245, 158, 11, 0.16);
+      --border-color: #303f69;
+      --shadow-card: 0 14px 34px -6px rgba(5, 10, 25, 0.6);
+      --card-grad: linear-gradient(135deg, #0b132b 0%, #1c2541 55%, #f59e0b 145%);
+    }
+
+    [data-theme="earthy-leather"] {
+      --bg-primary: #f5ebe0;
+      --bg-secondary: #fffcf7;
+      --bg-tertiary: #ebd9c8;
+      --text-primary: #3d2616;
+      --text-secondary: #6b4832;
+      --text-muted: #9e7b63;
+      --accent: #9c5a2b;
+      --accent-hover: #7d451e;
+      --accent-contrast: #fffcf7;
+      --accent-soft: rgba(156, 90, 43, 0.13);
+      --border-color: #dec7b2;
+      --shadow-card: 0 12px 28px -6px rgba(61, 38, 22, 0.09);
+      --card-grad: linear-gradient(135deg, #3d2616 0%, #5c3a21 55%, #9c5a2b 145%);
+    }
+
+    [data-theme="cyber-emerald"] {
+      --bg-primary: #061a14;
+      --bg-secondary: #0d2b22;
+      --bg-tertiary: #143d31;
+      --text-primary: #ecfdf5;
+      --text-secondary: #a7f3d0;
+      --text-muted: #5ea38c;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --accent-contrast: #041510;
+      --accent-soft: rgba(16, 185, 129, 0.16);
+      --border-color: #1c4f40;
+      --shadow-card: 0 14px 34px -6px rgba(2, 12, 9, 0.65);
+      --card-grad: linear-gradient(135deg, #04120e 0%, #0d2b22 55%, #10b981 145%);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      transition: background-color 0.3s ease, color 0.3s ease;
+      overflow-x: hidden;
+    }
+
+    .font-serif-brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .surface-card {
+      background-color: var(--bg-secondary);
+      border-color: var(--border-color);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .surface-subtle {
+      background-color: var(--bg-tertiary);
+      border-color: var(--border-color);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .text-muted-theme {
+      color: var(--text-secondary);
+    }
+
+    .text-faint-theme {
+      color: var(--text-muted);
+    }
+
+    .btn-accent {
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      transition: all 0.2s ease;
+    }
+
+    .btn-accent:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .badge-accent-soft {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .text-accent {
+      color: var(--accent);
+    }
+
+    .product-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+    }
+
+    .virtual-credit-card {
+      background: var(--card-grad);
+      box-shadow: 0 22px 38px -12px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Interactive Image Zoom Container */
+    .zoom-stage {
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .zoom-stage.zoomed {
+      cursor: zoom-out;
+    }
+    .zoom-stage img {
+      transition: transform 0.25s ease-out;
+      transform-origin: center center;
+    }
+    .zoom-stage.zoomed img {
+      transform: scale(2.15);
+    }
+
+    /* Equalizer Bars */
+    @keyframes eqPulse {
+      0%, 100% { height: 22%; }
+      50% { height: 100%; }
+    }
+    .eq-bar {
+      animation: eqPulse 0.6s ease-in-out infinite;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.14s; }
+    .eq-bar:nth-child(3) { animation-delay: 0.28s; }
+    .eq-bar:nth-child(4) { animation-delay: 0.42s; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 9999px; }
+
+    @media print {
+      body * { visibility: hidden; }
+      #printableReceiptArea, #printableReceiptArea * { visibility: visible; }
+      #printableReceiptArea { position: fixed; left: 0; top: 0; width: 100%; background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body data-theme="light-luxury" class="min-h-screen flex flex-col">
+
+  <!-- =========================================================================
+       TOP REPOSITORY & FULL-STACK ARCHITECTURE BAR
+       ========================================================================= -->
+  <div class="surface-subtle border-b text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold tracking-wider btn-accent">BSG-5000</span>
+        <span>5,000 Exclusive Models • 50 Items/Page • Pexels 5-Angle HD + Video Showcase • Instant Card Checkout</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a href="https://github.com/afnanaadi003-dev/bagage" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1 font-bold hover:underline text-accent">
+          <i class="fa-brands fa-github"></i>
+          <span>afnanaadi003-dev/bagage</span>
+        </a>
+        <span class="text-faint-theme">|</span>
+        <a href="https://github.com/afnanaadi003-dev/E-Bay" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1 font-bold hover:underline text-accent">
+          <i class="fa-brands fa-github"></i>
+          <span>afnanaadi003-dev/E-Bay</span>
+        </a>
+        <button onclick="openDevRepoModal()"
+                class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold border surface-card hover:opacity-85 transition cursor-pointer">
+          <i class="fa-solid fa-code-branch mr-1"></i> Full-Stack Code & Git Push
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PERSISTENT STICKY HEADER: CUSTOM BAGAGE LOGO + 5-THEME TOGGLER + CART
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 surface-card border-b backdrop-blur-md bg-opacity-95">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+
+      <!-- Custom Sleek Geometric Suitcase/Tote SVG Logo + Bagage Typography + BSG-5000 Badge -->
+      <a href="#top" onclick="resetAllFilters()" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl btn-accent flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Bagage Logo">
+            <!-- Telescopic Suitcase / Tote Top Handle -->
+            <path d="M13 11V7.5C13 6.11929 14.1193 5 15.5 5H20.5C21.8807 5 23 6.11929 23 7.5V11" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+            <!-- Minimalist Geometric Suitcase Frame -->
+            <rect x="6" y="11" width="24" height="19" rx="4.5" stroke="currentColor" stroke-width="2.3"/>
+            <!-- Architectural Vertical Straps -->
+            <line x1="12.5" y1="11.5" x2="12.5" y2="29.5" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.85"/>
+            <line x1="23.5" y1="11.5" x2="23.5" y2="29.5" stroke="currentColor" stroke-width="1.8" stroke-opacity="0.85"/>
+            <!-- Geometric Monogram 'B' / Clasp Emblem -->
+            <rect x="15.5" y="17.5" width="5" height="6" rx="1.5" fill="currentColor"/>
+            <!-- Spinner Wheels -->
+            <circle cx="11" cy="32.2" r="1.5" fill="currentColor"/>
+            <circle cx="25" cy="32.2" r="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-serif-brand text-3xl font-bold tracking-tight leading-none">Bagage</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono-code font-bold badge-accent-soft border" style="border-color: var(--accent);">
+              BSG-5000
+            </span>
+          </div>
+          <p class="text-[11px] text-muted-theme font-medium mt-0.5">Atelier Luggage, Leather & Footwear</p>
+        </div>
+      </a>
+
+      <!-- Search Input -->
+      <div class="flex-1 max-w-md min-w-[220px] order-3 lg:order-2 w-full lg:w-auto">
+        <div class="relative">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-faint-theme"></i>
+          <input id="searchInput" type="text" placeholder="Search 5,000 BSG models (e.g. BSG-0042, Weekender, Aero)..."
+                 oninput="handleSearchInput(this.value)"
+                 class="w-full pl-9 pr-9 py-2.5 rounded-xl border text-xs sm:text-sm surface-subtle focus:outline-none focus:ring-2 transition"
+                 style="--tw-ring-color: var(--accent);" />
+          <button id="clearSearchBtn" onclick="clearSearchInput()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs text-faint-theme hover:opacity-80 cursor-pointer">
+            <i class="fa-solid fa-circle-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- 5-Theme Toggle Switcher + Order History + Cart -->
+      <div class="flex items-center gap-2.5 order-2 lg:order-3">
+        <!-- 5 Themes Switcher -->
+        <div class="flex items-center gap-1.5 p-1.5 rounded-2xl border surface-subtle" title="Switch Storefront Theme (5 Themes)">
+          <span class="text-[11px] font-bold px-1 hidden xl:inline text-muted-theme">Theme:</span>
+          <button onclick="setStoreTheme('light-luxury')" data-theme-pill="light-luxury" title="1. Light Luxury (White, Alabaster, Gold)"
+                  class="theme-swatch w-6 h-6 rounded-full border-2 border-white shadow-sm transition-transform hover:scale-110 cursor-pointer"
+                  style="background: linear-gradient(135deg, #faf8f5 50%, #b8860b 50%);"></button>
+          <button onclick="setStoreTheme('obsidian-dark')" data-theme-pill="obsidian-dark" title="2. Obsidian Dark (Charcoal, Black, Silver)"
+                  class="theme-swatch w-6 h-6 rounded-full border-2 border-zinc-600 shadow-sm transition-transform hover:scale-110 cursor-pointer"
+                  style="background: linear-gradient(135deg, #0a0b0d 50%, #d1d5db 50%);"></button>
+          <button onclick="setStoreTheme('midnight-navy')" data-theme-pill="midnight-navy" title="3. Midnight Navy (Navy, Slate, Amber)"
+                  class="theme-swatch w-6 h-6 rounded-full border-2 border-slate-500 shadow-sm transition-transform hover:scale-110 cursor-pointer"
+                  style="background: linear-gradient(135deg, #0b132b 50%, #f59e0b 50%);"></button>
+          <button onclick="setStoreTheme('earthy-leather')" data-theme-pill="earthy-leather" title="4. Earthy Leather (Warm Tan, Espresso, Cream)"
+                  class="theme-swatch w-6 h-6 rounded-full border-2 border-amber-200 shadow-sm transition-transform hover:scale-110 cursor-pointer"
+                  style="background: linear-gradient(135deg, #f5ebe0 50%, #3d2616 50%);"></button>
+          <button onclick="setStoreTheme('cyber-emerald')" data-theme-pill="cyber-emerald" title="5. Cyber Emerald (Forest Green, Neon Mint)"
+                  class="theme-swatch w-6 h-6 rounded-full border-2 border-emerald-400 shadow-sm transition-transform hover:scale-110 cursor-pointer"
+                  style="background: linear-gradient(135deg, #061a14 50%, #10b981 50%);"></button>
+        </div>
+
+        <!-- Order History Button -->
+        <button onclick="openOrdersModal()" title="View Completed Card Orders"
+                class="relative p-2.5 rounded-xl border surface-subtle text-xs font-bold hover:opacity-85 transition cursor-pointer">
+          <i class="fa-solid fa-receipt text-sm"></i>
+          <span id="orderHistoryBadge" class="hidden absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full btn-accent text-[10px] font-extrabold flex items-center justify-center">0</span>
+        </button>
+
+        <!-- Shopping Bag Button -->
+        <button onclick="toggleCartDrawer(true)"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-extrabold text-xs sm:text-sm btn-accent shadow-sm cursor-pointer">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="hidden sm:inline">Bag</span>
+          <span id="headerCartCount" class="px-2 py-0.5 text-xs rounded-full bg-black/20 font-extrabold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HERO SHOWCASE & 4 CLICKABLE CATEGORY CARDS
+       ========================================================================= -->
+  <section id="top" class="max-w-7xl mx-auto w-full px-4 sm:px-6 pt-6 pb-3">
+    <div class="rounded-3xl border surface-card p-6 sm:p-8 shadow-sm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7 space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-extrabold badge-accent-soft">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>BSG-5000 FLAGSHIP ARCHIVE • 5,000 UNSEEN 2026 DESIGNS</span>
+          </div>
+          <h1 class="font-serif-brand text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
+            Architectural Luggage, Fine Leather & Precision Footwear.
+          </h1>
+          <p class="text-xs sm:text-sm text-muted-theme max-w-2xl leading-relaxed">
+            Explore all <strong>5,000 bespoke BSG models</strong> curated across four flagship departments. Inspect <strong>5 zoomable high-resolution Pexels angles</strong> and an <strong>auto-playing runway showcase video with ambient music</strong> on every product, then check out effortlessly by card.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button onclick="scrollToCatalog()" class="px-5 py-3 rounded-xl font-extrabold text-xs sm:text-sm btn-accent shadow cursor-pointer">
+              Browse 5,000 Models <i class="fa-solid fa-arrow-down ml-1.5"></i>
+            </button>
+            <button onclick="launchFeaturedVideoProduct()" class="px-5 py-3 rounded-xl font-extrabold text-xs sm:text-sm border surface-subtle hover:opacity-85 transition cursor-pointer">
+              <i class="fa-solid fa-circle-play mr-1.5 text-accent"></i> Watch Flagship Video + Music
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Clickable Category Cards Grid -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3" id="heroCategoryCards">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       CATALOG FILTER BAR & 50-PER-PAGE PRODUCT GRID
+       ========================================================================= -->
+  <section id="catalogSection" class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-4">
+    <!-- Category Pills + Sort + New Filter -->
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-4 border-b" style="border-color: var(--border-color);">
+      <div id="categoryFilterBar" class="flex flex-wrap items-center gap-2">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <label class="inline-flex items-center gap-2 text-xs font-bold px-3 py-2 rounded-xl border surface-card cursor-pointer select-none">
+          <input id="newArrivalCheckbox" type="checkbox" onchange="applyCatalogFilters()" class="rounded">
+          <span>2026 Premiere Edition</span>
+        </label>
+
+        <select id="sortOrderSelect" onchange="applyCatalogFilters()"
+                class="text-xs font-bold px-3 py-2.5 rounded-xl border surface-card focus:outline-none cursor-pointer">
+          <option value="bsg-asc">Sort: BSG-0001 to BSG-5000</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating-desc">Highest Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Status Strip -->
+    <div class="flex flex-wrap items-center justify-between gap-2 py-3.5 text-xs">
+      <div id="catalogStatsText" class="font-semibold text-muted-theme">
+        Showing <strong>1–50</strong> of <strong>5,000</strong> BSG models
+      </div>
+      <div class="flex items-center gap-2 font-semibold text-muted-theme">
+        <span>Active Theme: <strong id="currentThemeLabel" class="text-accent uppercase">Light Luxury</strong></span>
+        <span>•</span>
+        <span>Strict <strong>50 Items / Page</strong></span>
+      </div>
+    </div>
+
+    <!-- 50-Item Grid -->
+    <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5">
+      <!-- 50 Cards Rendered Dynamically -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyCatalogState" class="hidden text-center py-16 px-4 rounded-3xl border surface-card my-6">
+      <i class="fa-solid fa-suitcase-rolling text-4xl text-accent mb-3"></i>
+      <h3 class="text-xl font-bold">No BSG models matched your filter</h3>
+      <p class="text-xs sm:text-sm text-muted-theme mt-1">Clear your search query or view all 5,000 Bagage designs.</p>
+      <button onclick="resetAllFilters()" class="mt-4 px-5 py-2.5 rounded-xl text-xs font-extrabold btn-accent cursor-pointer">
+        Reset Catalog Filters
+      </button>
+    </div>
+
+    <!-- Pagination Bar (100 Pages Total for 5,000 Items @ 50/Page) -->
+    <div class="mt-10 p-4 rounded-2xl border surface-card flex flex-col md:flex-row items-center justify-between gap-4">
+      <div id="paginationMetaText" class="text-xs font-bold text-muted-theme">
+        Page 1 of 100 (50 items per page)
+      </div>
+
+      <div id="paginationControls" class="flex flex-wrap items-center justify-center gap-1.5">
+        <!-- Generated dynamically -->
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label for="pageJumpInput" class="text-xs font-bold text-muted-theme">Page:</label>
+        <input id="pageJumpInput" type="number" min="1" max="100" placeholder="1-100"
+               onkeydown="if(event.key==='Enter') handlePageJump()"
+               class="w-20 px-2.5 py-1.5 text-xs font-mono-code font-bold rounded-lg border surface-subtle text-center focus:outline-none" />
+        <button onclick="handlePageJump()" class="px-3 py-1.5 rounded-lg text-xs font-extrabold btn-accent cursor-pointer">
+          Go
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PRODUCT DETAIL MODAL: 5 ZOOMABLE IMAGES + AUTO-PLAYING VIDEO + MUSIC
+       ========================================================================= -->
+  <div id="productDetailModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-5 overflow-y-auto">
+    <div class="surface-card border rounded-3xl max-w-6xl w-full overflow-hidden shadow-2xl my-auto">
+      <!-- Top Header -->
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b" style="border-color: var(--border-color);">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="detailCategoryBadge" class="px-3 py-1 rounded-full text-xs font-extrabold uppercase badge-accent-soft">Category</span>
+          <span id="detailSkuBadge" class="px-2.5 py-1 rounded-lg text-xs font-mono-code font-bold surface-subtle">BSG-0001</span>
+          <span id="detailEditionBadge" class="hidden px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-emerald-600 text-white">2026 PREMIERE</span>
+        </div>
+        <button onclick="closeProductDetailModal()" class="w-9 h-9 rounded-full surface-subtle flex items-center justify-center hover:opacity-80 cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 p-5 sm:p-6 max-h-[86vh] overflow-y-auto">
+        <!-- Left 7 Cols: Interactive 5-Image Zoom Gallery + Auto-Playing Video with Ambient Music -->
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Media Mode Tabs & Music Controls -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="inline-flex p-1 rounded-xl border surface-subtle">
+              <button id="modeGalleryBtn" onclick="setDetailMediaMode('gallery')"
+                      class="px-3.5 py-1.5 rounded-lg text-xs font-extrabold btn-accent transition cursor-pointer">
+                <i class="fa-solid fa-images mr-1.5"></i> 5 HD Angles (Zoom)
+              </button>
+              <button id="modeVideoBtn" onclick="setDetailMediaMode('video')"
+                      class="px-3.5 py-1.5 rounded-lg text-xs font-extrabold text-muted-theme hover:opacity-85 transition cursor-pointer">
+                <i class="fa-solid fa-film mr-1.5"></i> Pexels Showcase Video
+              </button>
+            </div>
+
+            <!-- Ambient Music Player Bar -->
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl border surface-subtle">
+              <div id="musicEqBars" class="hidden items-end gap-0.5 h-3.5 mr-1">
+                <span class="eq-bar w-1 rounded-full" style="background: var(--accent);"></span>
+                <span class="eq-bar w-1 rounded-full" style="background: var(--accent);"></span>
+                <span class="eq-bar w-1 rounded-full" style="background: var(--accent);"></span>
+                <span class="eq-bar w-1 rounded-full" style="background: var(--accent);"></span>
+              </div>
+              <button onclick="toggleAmbientMusic()" class="text-xs font-extrabold flex items-center gap-1.5 cursor-pointer">
+                <i id="ambientMusicIcon" class="fa-solid fa-volume-xmark text-accent"></i>
+                <span id="ambientMusicLabel">Ambient Audio: Muted</span>
+              </button>
+              <button onclick="cycleMusicTrack()" title="Switch Ambient Track" class="text-[11px] px-2 py-0.5 rounded surface-card border font-bold cursor-pointer">
+                <i class="fa-solid fa-forward-step"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- 1) 5-Image Interactive Zoom Stage -->
+          <div id="detailGalleryStage" class="space-y-3">
+            <div id="zoomStageContainer" onclick="toggleImageZoom(event)" onmousemove="panZoomedImage(event)" onmouseleave="resetImageZoom()"
+                 class="zoom-stage relative rounded-2xl overflow-hidden border surface-subtle aspect-[16/10] bg-neutral-900 flex items-center justify-center">
+              <img id="detailMainImg" src="" alt="Product View" class="w-full h-full object-cover" />
+              <div class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-black/70 text-white text-xs font-bold backdrop-blur-xs pointer-events-none">
+                <span id="detailAngleLabel">1. Front View</span>
+              </div>
+              <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-black/65 text-white text-[11px] font-semibold pointer-events-none">
+                <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> Click image to Zoom
+              </div>
+            </div>
+
+            <!-- 5 Angle Thumbnails -->
+            <div id="detailThumbnailsGrid" class="grid grid-cols-5 gap-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- 2) Auto-Playing Pexels Showcase Video Stage -->
+          <div id="detailVideoStage" class="hidden space-y-2">
+            <div class="relative rounded-2xl overflow-hidden border surface-subtle aspect-[16/10] bg-black">
+              <video id="pexelsShowcaseVideo" class="w-full h-full object-cover" autoplay loop muted playsinline>
+                <source src="https://videos.pexels.com/video-files/4440954/4440954-uhd_2560_1440_25fps.mp4" type="video/mp4">
+              </video>
+              <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/75 via-transparent to-black/30 flex flex-col justify-between p-4">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 rounded-full bg-black/65 text-white text-xs font-bold">
+                    <i class="fa-solid fa-video mr-1.5 text-emerald-400"></i> Pexels 4K Editorial Film
+                  </span>
+                  <span id="activeTrackBadge" class="px-3 py-1 rounded-full bg-black/65 text-amber-300 text-xs font-mono-code">
+                    Track 1: Atelier Lounge
+                  </span>
+                </div>
+                <div class="flex items-center justify-between text-white">
+                  <div>
+                    <p id="videoCaptionTitle" class="font-bold text-sm sm:text-base">BSG Flagship Motion Study</p>
+                    <p class="text-xs text-slate-300">Auto-playing loop • Click Unmute for Ambient Synth Score</p>
+                  </div>
+                  <button onclick="toggleAmbientMusic()" class="pointer-events-auto px-3.5 py-2 rounded-xl text-xs font-extrabold btn-accent shadow cursor-pointer">
+                    <i class="fa-solid fa-music mr-1"></i> Unmute / Mute
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Specifications, Finish/Size Picker & Add to Bag / Instant Card Buy -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <p id="detailCollectionTag" class="text-xs font-extrabold uppercase tracking-widest text-accent">BAGAGE ATELIER COLLECTION</p>
+              <h2 id="detailProductTitle" class="font-serif-brand text-3xl font-bold mt-1 leading-tight">Model Name</h2>
+              <div class="flex items-center gap-3 mt-2 text-xs">
+                <span id="detailRatingText" class="text-amber-500 font-bold"><i class="fa-solid fa-star"></i> 4.9 (185 reviews)</span>
+                <span class="text-faint-theme">•</span>
+                <span class="text-emerald-500 font-bold"><i class="fa-solid fa-circle-check mr-1"></i>Ready to Dispatch</span>
+              </div>
+            </div>
+
+            <!-- Price Panel -->
+            <div class="p-4 rounded-2xl border surface-subtle flex items-baseline justify-between">
+              <div>
+                <span class="text-[11px] uppercase font-bold text-muted-theme block">Boutique Price</span>
+                <span id="detailPriceText" class="text-3xl font-extrabold">$295.00</span>
+              </div>
+              <div class="text-right">
+                <span id="detailComparePrice" class="text-sm line-through text-faint-theme block">$360.00</span>
+                <span class="text-xs font-extrabold text-emerald-500">Complimentary Express Courier</span>
+              </div>
+            </div>
+
+            <!-- Description & Craftsmanship Specs -->
+            <p id="detailDescription" class="text-xs sm:text-sm text-muted-theme leading-relaxed"></p>
+
+            <div id="detailSpecsList" class="grid grid-cols-2 gap-2 text-xs">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Option / Size Selector -->
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-2">
+                <span id="detailOptionLabel">Select Size / Edition:</span>
+                <span class="text-accent">5-Year Global Warranty</span>
+              </div>
+              <div id="detailOptionsGrid" class="grid grid-cols-4 gap-2">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Purchase CTAs -->
+          <div class="space-y-2.5 pt-3 border-t" style="border-color: var(--border-color);">
+            <button onclick="buyCurrentProductWithCard()"
+                    class="w-full py-3.5 px-5 rounded-2xl font-extrabold text-sm btn-accent shadow-lg flex items-center justify-center gap-2 hover:scale-[1.01] cursor-pointer">
+              <i class="fa-regular fa-credit-card"></i>
+              <span>Buy Now with Card (Stripe Express)</span>
+            </button>
+            <button onclick="addCurrentProductToBag()"
+                    class="w-full py-3 px-5 rounded-2xl font-extrabold text-sm border surface-subtle hover:opacity-85 flex items-center justify-center gap-2 transition cursor-pointer">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span>Add to Bagage Shopping Bag</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       SLIDE-OUT SHOPPING BAG DRAWER
+       ========================================================================= -->
+  <div id="cartDrawerOverlay" class="fixed inset-0 z-50 hidden bg-black/65 backdrop-blur-xs flex justify-end">
+    <div class="surface-card w-full max-w-md h-full flex flex-col border-l shadow-2xl">
+      <div class="p-5 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-bag-shopping text-accent text-lg"></i>
+          <h3 class="font-serif-brand text-2xl font-bold">Shopping Bag</h3>
+          <span id="drawerBagBadge" class="px-2 py-0.5 rounded-full text-xs font-extrabold badge-accent-soft">0</span>
+        </div>
+        <button onclick="toggleCartDrawer(false)" class="w-8 h-8 rounded-full surface-subtle flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Bag Items -->
+      <div id="bagItemsList" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Promo Code & Totals -->
+      <div class="p-5 border-t space-y-3 surface-subtle" style="border-color: var(--border-color);">
+        <div class="flex gap-2">
+          <input id="promoCodeInput" type="text" placeholder="Promo code (try BAGAGE10)"
+                 class="flex-1 px-3 py-2 rounded-xl border text-xs font-mono-code surface-card focus:outline-none" />
+          <button onclick="applyPromoCode()" class="px-3.5 py-2 rounded-xl text-xs font-extrabold border surface-card hover:opacity-85 cursor-pointer">
+            Apply
+          </button>
+        </div>
+
+        <div class="space-y-1 text-xs">
+          <div class="flex justify-between text-muted-theme">
+            <span>Subtotal</span>
+            <span id="bagSubtotalText" class="font-bold">$0.00</span>
+          </div>
+          <div id="discountRow" class="hidden flex justify-between text-emerald-500 font-bold">
+            <span>VIP Discount (BAGAGE10 - 10%)</span>
+            <span id="bagDiscountText">-$0.00</span>
+          </div>
+          <div class="flex justify-between text-muted-theme">
+            <span>Estimated Tax (5%)</span>
+            <span id="bagTaxText" class="font-bold">$0.00</span>
+          </div>
+          <div class="flex justify-between text-base font-extrabold pt-2 border-t" style="border-color: var(--border-color);">
+            <span>Total Due</span>
+            <span id="bagGrandTotalText" class="text-accent">$0.00</span>
+          </div>
+        </div>
+
+        <button id="checkoutTriggerBtn" onclick="openStripeCardModal()"
+                class="w-full py-3.5 rounded-2xl font-extrabold text-sm btn-accent shadow-md flex items-center justify-center gap-2 disabled:opacity-40 cursor-pointer">
+          <i class="fa-solid fa-lock"></i>
+          <span>Proceed to Card Payment</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       STRIPE CARD CHECKOUT & INSTANT RECEIPT MODAL
+       ========================================================================= -->
+  <div id="stripeCheckoutModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="surface-card border rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-auto">
+      <div class="px-6 py-4 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+        <div class="flex items-center gap-2">
+          <i class="fa-brands fa-stripe text-2xl text-accent"></i>
+          <h3 class="font-extrabold text-base sm:text-lg">Bagage Secure Card Checkout</h3>
+        </div>
+        <button onclick="closeStripeCardModal()" class="w-8 h-8 rounded-full surface-subtle flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Step 1: Card Entry Form -->
+      <div id="cardPaymentStep" class="grid grid-cols-1 md:grid-cols-12 gap-6 p-6">
+        <!-- Live 3D Card Preview -->
+        <div class="md:col-span-5 flex flex-col justify-between space-y-4">
+          <div class="virtual-credit-card rounded-2xl p-5 text-white flex flex-col justify-between h-48">
+            <div class="flex items-center justify-between">
+              <span class="font-serif-brand font-bold tracking-wider text-lg">Bagage</span>
+              <i id="liveCardBrandIcon" class="fa-brands fa-cc-visa text-2xl"></i>
+            </div>
+            <div>
+              <div class="w-9 h-6 rounded bg-amber-300/80 mb-3"></div>
+              <p id="liveCardDigits" class="font-mono-code text-base tracking-widest font-bold">•••• •••• •••• 4242</p>
+            </div>
+            <div class="flex items-end justify-between text-xs">
+              <div>
+                <span class="text-[9px] uppercase text-slate-300 block">Cardholder</span>
+                <span id="liveCardHolder" class="font-bold uppercase">ATELIER CLIENT</span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase text-slate-300 block">Exp</span>
+                <span id="liveCardExp" class="font-mono-code font-bold">08/29</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="fillStripeTestCard()"
+                  class="w-full py-2 px-3 rounded-xl border surface-subtle text-xs font-extrabold hover:opacity-85 transition cursor-pointer">
+            <i class="fa-solid fa-wand-magic-sparkles mr-1 text-accent"></i> 1-Click Fill Stripe Test Card (4242)
+          </button>
+
+          <div class="p-3.5 rounded-2xl border surface-subtle text-xs space-y-1">
+            <div class="flex justify-between"><span>Items:</span><strong id="checkoutSummaryCount">1</strong></div>
+            <div class="flex justify-between text-sm font-extrabold pt-1 border-t" style="border-color: var(--border-color);">
+              <span>Total Charge:</span><span id="checkoutSummaryTotal" class="text-accent">$0.00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment Form -->
+        <form onsubmit="submitCardOrder(event)" class="md:col-span-7 space-y-3.5">
+          <div>
+            <label class="block text-xs font-bold mb-1">Cardholder Full Name</label>
+            <input id="inputCardName" type="text" required placeholder="Afnan Aadi"
+                   oninput="syncLiveCardPreview()"
+                   class="w-full px-3.5 py-2.5 rounded-xl border text-sm surface-subtle focus:outline-none" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold mb-1">Card Number (Visa, Mastercard, Amex)</label>
+            <div class="relative">
+              <input id="inputCardNumber" type="text" required maxlength="19" placeholder="4242 4242 4242 4242"
+                     oninput="handleCardNumberMask(this)"
+                     class="w-full px-3.5 py-2.5 rounded-xl border text-sm font-mono-code surface-subtle focus:outline-none" />
+              <div class="absolute right-3 top-1/2 -translate-y-1/2 flex gap-1.5 text-base text-muted-theme">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-amex"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold mb-1">Expiry (MM/YY)</label>
+              <input id="inputCardExpiry" type="text" required maxlength="5" placeholder="08/29"
+                     oninput="handleExpiryMask(this)"
+                     class="w-full px-3.5 py-2.5 rounded-xl border text-sm font-mono-code surface-subtle focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1">CVC / CVV</label>
+              <input id="inputCardCvc" type="password" required maxlength="4" placeholder="123"
+                     class="w-full px-3.5 py-2.5 rounded-xl border text-sm font-mono-code surface-subtle focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold mb-1">Shipping Destination</label>
+            <input id="inputShippingAddress" type="text" required placeholder="Suite / Street / City / Country"
+                   class="w-full px-3.5 py-2.5 rounded-xl border text-sm surface-subtle focus:outline-none" />
+          </div>
+
+          <button type="submit" id="confirmChargeBtn"
+                  class="w-full py-3.5 rounded-2xl font-extrabold text-sm btn-accent shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-shield-check"></i>
+            <span id="confirmChargeText">Authorize Card Payment</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: Instant Printable Receipt -->
+      <div id="instantReceiptStep" class="hidden p-6 sm:p-8 space-y-5">
+        <div id="printableReceiptArea" class="p-6 rounded-2xl border surface-subtle space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b pb-4" style="border-color: var(--border-color);">
+            <div>
+              <span class="font-serif-brand text-3xl font-bold">Bagage</span>
+              <span class="ml-2 px-2 py-0.5 rounded text-[10px] font-mono-code font-bold badge-accent-soft">OFFICIAL RECEIPT</span>
+              <p class="text-xs text-muted-theme mt-0.5" id="receiptTimestamp"></p>
+            </div>
+            <div class="text-right font-mono-code text-xs">
+              <p class="font-bold" id="receiptOrderNumber">ORD-BSG-000000</p>
+              <p class="text-emerald-500 font-bold">PAID BY CARD (<span id="receiptCardMask">•••• 4242</span>)</p>
+            </div>
+          </div>
+
+          <div id="receiptLineItems" class="space-y-2 text-xs">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="border-t pt-3 flex items-center justify-between text-sm font-extrabold" style="border-color: var(--border-color);">
+            <span>Total Settled</span>
+            <span id="receiptFinalTotal" class="text-accent text-lg">$0.00</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-3">
+          <button onclick="window.print()" class="px-4 py-2.5 rounded-xl text-xs font-extrabold border surface-subtle hover:opacity-85 cursor-pointer">
+            <i class="fa-solid fa-print mr-1.5"></i> Print / Save PDF Receipt
+          </button>
+          <button onclick="closeStripeCardModal()" class="px-5 py-2.5 rounded-xl text-xs font-extrabold btn-accent cursor-pointer">
+            Continue Shopping BSG-5000
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       ORDER HISTORY MODAL
+       ========================================================================= -->
+  <div id="ordersHistoryModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="surface-card border rounded-3xl max-w-2xl w-full p-6 space-y-4 shadow-2xl max-h-[82vh] flex flex-col">
+      <div class="flex items-center justify-between border-b pb-3" style="border-color: var(--border-color);">
+        <h3 class="font-serif-brand text-2xl font-bold">Completed Card Orders</h3>
+        <button onclick="closeOrdersModal()" class="w-8 h-8 rounded-full surface-subtle flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="ordersHistoryBody" class="flex-1 overflow-y-auto space-y-3 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FULL-STACK NEXT.JS + PRISMA + STRIPE & GIT PUSH EXPLORER MODAL
+       ========================================================================= -->
+  <div id="devRepoModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="surface-card border rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl my-auto">
+      <div class="px-6 py-4 border-b flex items-center justify-between" style="border-color: var(--border-color);">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-brands fa-github text-xl text-accent"></i>
+          <div>
+            <h3 class="font-extrabold text-base sm:text-lg">Bagage (BSG-5000) Full-Stack Code & Git Push Guide</h3>
+            <p class="text-[11px] text-muted-theme">Next.js App Router • Prisma ORM • Pexels API • Stripe Card Checkout</p>
+          </div>
+        </div>
+        <button onclick="closeDevRepoModal()" class="w-8 h-8 rounded-full surface-subtle flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4 max-h-[80vh] overflow-y-auto">
+        <!-- File Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="showRepoFile('git')" id="repoTab-git" class="repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold btn-accent cursor-pointer">Git Push Commands</button>
+          <button onclick="showRepoFile('prisma')" id="repoTab-prisma" class="repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold surface-subtle border cursor-pointer">prisma/schema.prisma</button>
+          <button onclick="showRepoFile('seed')" id="repoTab-seed" class="repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold surface-subtle border cursor-pointer">prisma/seed.ts (5,000 BSG)</button>
+          <button onclick="showRepoFile('stripe')" id="repoTab-stripe" class="repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold surface-subtle border cursor-pointer">app/api/checkout/route.ts</button>
+          <button onclick="showRepoFile('env')" id="repoTab-env" class="repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold surface-subtle border cursor-pointer">.env.example & README</button>
+        </div>
+
+        <div class="relative">
+          <button onclick="copyActiveRepoCode()" class="absolute top-3 right-3 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold backdrop-blur-xs cursor-pointer">
+            <i class="fa-regular fa-copy mr-1"></i> Copy Code
+          </button>
+          <pre id="repoCodeViewer" class="p-4 rounded-2xl bg-zinc-950 text-emerald-400 text-xs font-mono-code overflow-x-auto leading-relaxed max-h-96"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="fixed bottom-5 right-5 z-50 hidden">
+    <div class="px-4 py-3 rounded-2xl shadow-xl border surface-card flex items-center gap-2.5 text-xs font-extrabold">
+      <i class="fa-solid fa-circle-check text-emerald-500 text-base"></i>
+      <span id="toastText">Notification</span>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="mt-auto border-t surface-card py-8 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-theme">
+      <div class="flex items-center gap-2">
+        <span class="font-serif-brand text-xl font-bold" style="color: var(--text-primary);">Bagage</span>
+        <span class="px-2 py-0.5 rounded font-mono-code font-bold badge-accent-soft">BSG-5000</span>
+        <span>• 5,000 Models • 50/Page • 5 Themes</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 font-bold">
+        <button onclick="selectCategoryFilter('Leather')" class="hover:underline cursor-pointer">Leather</button>
+        <button onclick="selectCategoryFilter('Cades / Sneakers')" class="hover:underline cursor-pointer">Cades / Sneakers</button>
+        <button onclick="selectCategoryFilter('Sponse / Sports')" class="hover:underline cursor-pointer">Sponse / Sports</button>
+        <button onclick="selectCategoryFilter('Formal & Office')" class="hover:underline cursor-pointer">Formal & Office</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE: 5,000 BSG CATALOG, 50/PAGE PAGINATION, PEXELS & AUDIO
+       ========================================================================= -->
+  <script>
+    /* -------------------------------------------------------------------------
+       1. CATEGORIES & VERIFIED PEXELS PHOTO/VIDEO LIBRARIES
+       ------------------------------------------------------------------------- */
+    const CATEGORIES = [
+      {
+        id: 'Leather',
+        label: 'Leather',
+        subtitle: 'Briefcases, Duffels, Totes & Satchels',
+        icon: 'fa-briefcase',
+        count: 1250,
+        options: ['Cognac', 'Espresso', 'Obsidian', 'Saddle Tan']
+      },
+      {
+        id: 'Cades / Sneakers',
+        label: 'Cades / Sneakers',
+        subtitle: 'Urban Travel Sneakers & Slip-Ons',
+        icon: 'fa-shoe-prints',
+        count: 1250,
+        options: ['US 8', 'US 9', 'US 10', 'US 11']
+      },
+      {
+        id: 'Sponse / Sports',
+        label: 'Sponse / Sports',
+        subtitle: 'Gym Duffels & Waterproof Packs',
+        icon: 'fa-person-running',
+        count: 1250,
+        options: ['25L Pack', '40L Duffel', '55L Pro', 'US 10']
+      },
+      {
+        id: 'Formal & Office',
+        label: 'Formal & Office',
+        subtitle: 'Executive Folios & Dress Footwear',
+        icon: 'fa-user-tie',
+        count: 1250,
+        options: ['14" Folio', '16" Brief', 'EU 42', 'EU 43']
+      }
+    ];
+
+    // Verified Pexels High-Res Image Pools per Category
+    const PEXELS_IMAGES = {
+      'Leather': [
+        'https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1204464/pexels-photo-1204464.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/934063/pexels-photo-934063.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/2422476/pexels-photo-2422476.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1936848/pexels-photo-1936848.jpeg?auto=compress&cs=tinysrgb&w=900'
+      ],
+      'Cades / Sneakers': [
+        'https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/19090/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/2385477/pexels-photo-2385477.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1464625/pexels-photo-1464625.jpeg?auto=compress&cs=tinysrgb&w=900'
+      ],
+      'Sponse / Sports': [
+        'https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/3756042/pexels-photo-3756042.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/2529147/pexels-photo-2529147.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1032110/pexels-photo-1032110.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1294731/pexels-photo-1294731.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/2421374/pexels-photo-2421374.jpeg?auto=compress&cs=tinysrgb&w=900'
+      ],
+      'Formal & Office': [
+        'https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/292999/pexels-photo-292999.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/267320/pexels-photo-267320.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/293406/pexels-photo-293406.jpeg?auto=compress&cs=tinysrgb&w=900',
+        'https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=900'
+      ]
+    };
+
+    const PEXELS_VIDEO_STREAMS = [
+      'https://videos.pexels.com/video-files/4440954/4440954-uhd_2560_1440_25fps.mp4',
+      'https://videos.pexels.com/video-files/4380323/4380323-uhd_2560_1440_30fps.mp4',
+      'https://videos.pexels.com/video-files/5319759/5319759-uhd_2560_1440_25fps.mp4'
+    ];
+
+    const ANGLE_TITLES = [
+      '1. Front View',
+      '2. Side Profile',
+      '3. Interior / Craft',
+      '4. Lifestyle',
+      '5. Close-Up Texture'
+    ];
+
+    const ARCHETYPE_NOUNS = {
+      'Leather': ['Heritage Weekender', 'Full-Grain Briefcase', 'Vachetta Tote', 'Saddle Satchel', 'Grand Voyager Duffel'],
+      'Cades / Sneakers': ['Aero Knit Runner', 'CloudStride Slip-On', 'Veloce Court Cade', 'Zenith Travel Sneaker', 'Pulse Urban Walker'],
+      'Sponse / Sports': ['HydroShield Gym Duffel', 'Apex 40L Aero Pack', 'CarbonTrack Runner', 'StormProof Holdall', 'Kinetix Sprint Trainer'],
+      'Formal & Office': ['Executive 16" Attache', 'Savile Oxford Brogue', 'Windsor Leather Folio', 'Monarch Monk-Strap', 'Sterling Boardroom Case']
+    };
+
+    const ATELIER_PREFIXES = [
+      'Aurelia', 'Veloce', 'Sovereign', 'Valmont', 'Kinetix', 'Caelum', 'Solstice', 'Meridian',
+      'Altair', 'Novus', 'Bespoke', 'Onyx', 'Veritas', 'Lumiere', 'Strata', 'Chronos',
+      'Imperia', 'Vanguard', 'Aether', 'Palazzo'
+    ];
+
+    /* -------------------------------------------------------------------------
+       2. GENERATE ALL 5,000 UNIQUE BSG MODELS (BSG-0001 TO BSG-5000)
+       ------------------------------------------------------------------------- */
+    const BSG_CATALOG = [];
+    (function seed5000Models() {
+      for (let i = 1; i <= 5000; i++) {
+        const catObj = CATEGORIES[(i - 1) % CATEGORIES.length];
+        const cat = catObj.id;
+        const prefix = ATELIER_PREFIXES[(i * 7) % ATELIER_PREFIXES.length];
+        const nounList = ARCHETYPE_NOUNS[cat];
+        const noun = nounList[(i * 3) % nounList.length];
+        const seriesNum = 10 + (i % 90);
+        const sku = `BSG-${String(i).padStart(4, '0')}`;
+
+        // 5 distinct Pexels images per item
+        const pool = PEXELS_IMAGES[cat];
+        const images = [];
+        for (let a = 0; a < 5; a++) {
+          images.push(pool[(i + a) % pool.length]);
+        }
+
+        const price = (cat === 'Leather' || cat === 'Formal & Office')
+          ? 165 + ((i * 23) % 385)
+          : 95 + ((i * 19) % 210);
+
+        BSG_CATALOG.push({
+          id: i,
+          sku,
+          category: cat,
+          name: `${prefix} ${noun} Mk.${seriesNum}`,
+          price,
+          comparePrice: Math.round(price * 1.25),
+          rating: (4.6 + ((i % 4) * 0.1)).toFixed(1),
+          reviews: 24 + ((i * 13) % 390),
+          isPremiere2026: i <= 250 || i % 3 === 0,
+          images,
+          videoUrl: PEXELS_VIDEO_STREAMS[i % PEXELS_VIDEO_STREAMS.length],
+          options: catObj.options,
+          specs: [
+            { label: 'Model Code', value: sku },
+            { label: 'Material', value: cat === 'Leather' || cat === 'Formal & Office' ? 'Italian Full-Grain' : 'Ballistic Micro-Weave' },
+            { label: 'Hardware', value: 'Brushed Aerospace Alloy' },
+            { label: 'Protection', value: 'Weather-Sealed Nano Coat' }
+          ],
+          description: `Crafted exclusively for the Bagage BSG-5000 archive. The ${prefix} ${noun} Mk.${seriesNum} combines ergonomic weight distribution, reinforced artisan stitching, and bespoke hardware tailored for modern global transit.`
+        });
+      }
+    })();
+
+    /* -------------------------------------------------------------------------
+       3. STATE & PERSISTENT 5-THEME ENGINE
+       ------------------------------------------------------------------------- */
+    const PER_PAGE = 50;
+    const THEME_NAMES = {
+      'light-luxury': 'Light Luxury',
+      'obsidian-dark': 'Obsidian Dark',
+      'midnight-navy': 'Midnight Navy',
+      'earthy-leather': 'Earthy Leather',
+      'cyber-emerald': 'Cyber Emerald'
+    };
+
+    let appState = {
+      theme: localStorage.getItem('bagage_theme') || 'light-luxury',
+      category: 'ALL',
+      search: '',
+      premiereOnly: false,
+      sort: 'bsg-asc',
+      page: 1,
+      filtered: [...BSG_CATALOG],
+      bag: [],
+      promoApplied: false,
+      orders: [],
+      activeProduct: null,
+      activeImageIdx: 0,
+      selectedOption: '',
+      mediaMode: 'gallery',
+      musicMuted: true,
+      trackIndex: 0
+    };
+
+    function setStoreTheme(themeKey) {
+      appState.theme = themeKey;
+      localStorage.setItem('bagage_theme', themeKey);
+      document.body.setAttribute('data-theme', themeKey);
+      document.getElementById('currentThemeLabel').textContent = THEME_NAMES[themeKey] || themeKey;
+
+      document.querySelectorAll('.theme-swatch').forEach(btn => {
+        const active = btn.getAttribute('data-theme-pill') === themeKey;
+        btn.classList.toggle('ring-2', active);
+        btn.classList.toggle('ring-offset-2', active);
+        btn.classList.toggle('scale-110', active);
+      });
+    }
+
+    /* -------------------------------------------------------------------------
+       4. CATEGORY CARDS, FILTERS & 50-PER-PAGE PAGINATION
+       ------------------------------------------------------------------------- */
+    function renderCategoryUI() {
+      // Hero 4 Category Cards
+      const heroCards = document.getElementById('heroCategoryCards');
+      heroCards.innerHTML = CATEGORIES.map(cat => `
+        <button onclick="selectCategoryFilter('${cat.id}'); scrollToCatalog();"
+                class="text-left p-4 rounded-2xl border surface-subtle hover:border-amber-500 transition group cursor-pointer">
+          <div class="flex items-center justify-between mb-2">
+            <span class="w-9 h-9 rounded-xl btn-accent flex items-center justify-center text-sm shadow-xs">
+              <i class="fa-solid ${cat.icon}"></i>
+            </span>
+            <span class="text-[11px] font-mono-code font-bold text-accent">${cat.count.toLocaleString()} SKUs</span>
+          </div>
+          <p class="font-extrabold text-sm group-hover:underline">${cat.label}</p>
+          <p class="text-[11px] text-muted-theme line-clamp-1 mt-0.5">${cat.subtitle}</p>
+        </button>
+      `).join('');
+
+      // Filter Bar Tabs
+      const bar = document.getElementById('categoryFilterBar');
+      const allActive = appState.category === 'ALL';
+      let html = `
+        <button onclick="selectCategoryFilter('ALL')"
+                class="px-3.5 py-2 rounded-xl text-xs font-extrabold border transition cursor-pointer ${
+                  allActive ? 'btn-accent border-transparent shadow-xs' : 'surface-card hover:opacity-85'
+                }">
+          All BSG-5000 <span class="ml-1 opacity-80">(5,000)</span>
+        </button>
+      `;
+      html += CATEGORIES.map(cat => {
+        const active = appState.category === cat.id;
+        return `
+          <button onclick="selectCategoryFilter('${cat.id}')"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold border transition cursor-pointer ${
+                    active ? 'btn-accent border-transparent shadow-xs' : 'surface-card hover:opacity-85'
+                  }">
+            <i class="fa-solid ${cat.icon}"></i>
+            <span>${cat.label}</span>
+            <span class="opacity-75">(${cat.count})</span>
+          </button>
+        `;
+      }).join('');
+      bar.innerHTML = html;
+    }
+
+    function selectCategoryFilter(catId) {
+      appState.category = catId;
+      appState.page = 1;
+      renderCategoryUI();
+      applyCatalogFilters();
+    }
+
+    function handleSearchInput(val) {
+      appState.search = val.trim().toLowerCase();
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !appState.search);
+      appState.page = 1;
+      applyCatalogFilters();
+    }
+
+    function clearSearchInput() {
+      document.getElementById('searchInput').value = '';
+      handleSearchInput('');
+    }
+
+    function resetAllFilters() {
+      appState.category = 'ALL';
+      appState.search = '';
+      appState.premiereOnly = false;
+      appState.sort = 'bsg-asc';
+      appState.page = 1;
+      document.getElementById('searchInput').value = '';
+      document.getElementById('newArrivalCheckbox').checked = false;
+      document.getElementById('sortOrderSelect').value = 'bsg-asc';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderCategoryUI();
+      applyCatalogFilters();
+    }
+
+    function applyCatalogFilters() {
+      appState.premiereOnly = document.getElementById('newArrivalCheckbox').checked;
+      appState.sort = document.getElementById('sortOrderSelect').value;
+
+      let list = BSG_CATALOG.filter(item => {
+        const matchCat = appState.category === 'ALL' || item.category === appState.category;
+        const matchPremiere = !appState.premiereOnly || item.isPremiere2026;
+        const matchQuery = !appState.search ||
+          item.sku.toLowerCase().includes(appState.search) ||
+          item.name.toLowerCase().includes(appState.search) ||
+          item.category.toLowerCase().includes(appState.search);
+        return matchCat && matchPremiere && matchQuery;
+      });
+
+      if (appState.sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      else if (appState.sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+      else if (appState.sort === 'rating-desc') list.sort((a, b) => parseFloat(b.rating) - parseFloat(a.rating));
+      else list.sort((a, b) => a.id - b.id);
+
+      appState.filtered = list;
+      renderProductsPage();
+    }
+
+    function renderProductsPage() {
+      const total = appState.filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
+      if (appState.page > totalPages) appState.page = totalPages;
+
+      const start = (appState.page - 1) * PER_PAGE;
+      const end = Math.min(start + PER_PAGE, total);
+      const slice = appState.filtered.slice(start, end);
+
+      const grid = document.getElementById('productsGrid');
+      const empty = document.getElementById('emptyCatalogState');
+      const stats = document.getElementById('catalogStatsText');
+
+      if (total === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        stats.innerHTML = `Showing <strong>0</strong> BSG models`;
+      } else {
+        empty.classList.add('hidden');
+        stats.innerHTML = `Showing <strong>${start + 1}–${end}</strong> of <strong>${total.toLocaleString()}</strong> BSG models (Page ${appState.page} of ${totalPages})`;
+
+        grid.innerHTML = slice.map(item => `
+          <article class="product-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+            <div>
+              <div onclick="openProductDetailModal(${item.id})" class="relative aspect-[4/3] overflow-hidden bg-neutral-900 cursor-pointer">
+                <img src="${item.images[0]}" alt="${item.name}" loading="lazy"
+                     onerror="this.src='https://placehold.co/600x450/1c1917/ffffff?text=${item.sku}'"
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md bg-black/75 text-white font-mono-code text-[10px] font-bold backdrop-blur-xs">
+                  ${item.sku}
+                </span>
+                ${item.isPremiere2026 ? `
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md btn-accent text-[9px] font-extrabold uppercase shadow">
+                    NEW 2026
+                  </span>
+                ` : ''}
+                <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/70 text-white text-[10px] font-semibold">
+                  <i class="fa-solid fa-images mr-1"></i>5 + <i class="fa-solid fa-video ml-0.5"></i>
+                </span>
+              </div>
+
+              <div class="p-3.5 space-y-1.5">
+                <div class="flex items-center justify-between text-[10px] font-extrabold uppercase tracking-wider">
+                  <span class="text-accent">${item.category}</span>
+                  <span class="text-amber-500"><i class="fa-solid fa-star"></i> ${item.rating}</span>
+                </div>
+                <h3 onclick="openProductDetailModal(${item.id})"
+                    class="font-bold text-sm leading-snug line-clamp-2 hover:underline cursor-pointer">
+                  ${item.name}
+                </h3>
+              </div>
+            </div>
+
+            <div class="px-3.5 pb-3.5 pt-2 border-t flex items-center justify-between gap-2" style="border-color: var(--border-color);">
+              <div>
+                <span class="text-base font-extrabold">$${item.price}</span>
+                <span class="text-[11px] line-through text-faint-theme ml-1">$${item.comparePrice}</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button onclick="openProductDetailModal(${item.id})" title="Inspect 5 Angles & Video"
+                        class="p-2 rounded-xl border surface-subtle text-xs hover:opacity-80 cursor-pointer">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+                <button onclick="quickAddToBag(${item.id})"
+                        class="px-3 py-2 rounded-xl text-xs font-extrabold btn-accent shadow-xs cursor-pointer">
+                  <i class="fa-solid fa-plus mr-1"></i>Bag
+                </button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      renderPaginationBar(totalPages);
+    }
+
+    function renderPaginationBar(totalPages) {
+      document.getElementById('paginationMetaText').textContent =
+        `Page ${appState.page} of ${totalPages} • Strict ${PER_PAGE} items per page`;
+      document.getElementById('pageJumpInput').max = totalPages;
+
+      const wrap = document.getElementById('paginationControls');
+      let html = `
+        <button onclick="goToCatalogPage(1)" ${appState.page === 1 ? 'disabled' : ''}
+                class="px-2.5 py-1.5 rounded-xl text-xs font-bold border surface-subtle disabled:opacity-40 cursor-pointer">First</button>
+        <button onclick="goToCatalogPage(${appState.page - 1})" ${appState.page === 1 ? 'disabled' : ''}
+                class="px-3 py-1.5 rounded-xl text-xs font-bold border surface-subtle disabled:opacity-40 cursor-pointer">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+      `;
+
+      const pageSet = new Set([1, totalPages, appState.page, appState.page - 1, appState.page + 1, appState.page - 2, appState.page + 2]);
+      const pages = [...pageSet].filter(p => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+
+      let last = 0;
+      for (const p of pages) {
+        if (p - last > 1) html += `<span class="px-1 text-xs text-faint-theme">...</span>`;
+        const isCurrent = p === appState.page;
+        html += `
+          <button onclick="goToCatalogPage(${p})"
+                  class="w-8 h-8 rounded-xl text-xs font-extrabold border transition cursor-pointer ${
+                    isCurrent ? 'btn-accent border-transparent shadow-xs' : 'surface-subtle hover:opacity-80'
+                  }">${p}</button>
+        `;
+        last = p;
+      }
+
+      html += `
+        <button onclick="goToCatalogPage(${appState.page + 1})" ${appState.page === totalPages ? 'disabled' : ''}
+                class="px-3 py-1.5 rounded-xl text-xs font-bold border surface-subtle disabled:opacity-40 cursor-pointer">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <button onclick="goToCatalogPage(${totalPages})" ${appState.page === totalPages ? 'disabled' : ''}
+                class="px-2.5 py-1.5 rounded-xl text-xs font-bold border surface-subtle disabled:opacity-40 cursor-pointer">Last</button>
+      `;
+      wrap.innerHTML = html;
+    }
+
+    function goToCatalogPage(p) {
+      const totalPages = Math.max(1, Math.ceil(appState.filtered.length / PER_PAGE));
+      if (p < 1 || p > totalPages) return;
+      appState.page = p;
+      renderProductsPage();
+      scrollToCatalog();
+    }
+
+    function handlePageJump() {
+      const val = parseInt(document.getElementById('pageJumpInput').value, 10);
+      if (!isNaN(val)) goToCatalogPage(val);
+    }
+
+    function scrollToCatalog() {
+      document.getElementById('catalogSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* -------------------------------------------------------------------------
+       5. PRODUCT DETAIL MODAL: 5 ZOOMABLE ANGLES + PEXELS VIDEO + AMBIENT MUSIC
+       ------------------------------------------------------------------------- */
+    const AMBIENT_TRACKS = [
+      { name: 'Atelier Lounge', chords: [[261.63, 329.63, 392.0, 493.88], [220.0, 261.63, 329.63, 392.0], [174.61, 220.0, 261.63, 349.23], [196.0, 246.94, 293.66, 392.0]] },
+      { name: 'Midnight Concorde', chords: [[293.66, 349.23, 440.0, 523.25], [246.94, 293.66, 369.99, 440.0], [196.0, 246.94, 293.66, 392.0], [220.0, 277.18, 329.63, 415.30]] }
+    ];
+    let webAudioCtx = null;
+    let ambientTimer = null;
+
+    function startAmbientAudio() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!webAudioCtx) webAudioCtx = new AC();
+        if (webAudioCtx.state === 'suspended') webAudioCtx.resume();
+
+        appState.musicMuted = false;
+        syncAmbientAudioUI();
+
+        if (ambientTimer) clearInterval(ambientTimer);
+        let beat = 0;
+
+        const triggerChord = () => {
+          if (appState.musicMuted || !webAudioCtx) return;
+          const now = webAudioCtx.currentTime;
+          const track = AMBIENT_TRACKS[appState.trackIndex % AMBIENT_TRACKS.length];
+          const chord = track.chords[beat % track.chords.length];
+
+          chord.forEach((freq, i) => {
+            const osc = webAudioCtx.createOscillator();
+            const gain = webAudioCtx.createGain();
+            osc.type = i % 2 === 0 ? 'sine' : 'triangle';
+            osc.frequency.setValueAtTime(freq, now);
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.exponentialRampToValueAtTime(0.03, now + 0.12);
+            gain.gain.exponentialRampToValueAtTime(0.0005, now + 1.1);
+            osc.connect(gain);
+            gain.connect(webAudioCtx.destination);
+            osc.start(now);
+            osc.stop(now + 1.15);
+          });
+          beat++;
+        };
+
+        triggerChord();
+        ambientTimer = setInterval(triggerChord, 1100);
+      } catch (err) {
+        console.warn('Audio init skipped:', err);
+      }
+    }
+
+    function stopAmbientAudio() {
+      appState.musicMuted = true;
+      if (ambientTimer) {
+        clearInterval(ambientTimer);
+        ambientTimer = null;
+      }
+      syncAmbientAudioUI();
+    }
+
+    function toggleAmbientMusic() {
+      if (appState.musicMuted) startAmbientAudio();
+      else stopAmbientAudio();
+    }
+
+    function cycleMusicTrack() {
+      appState.trackIndex = (appState.trackIndex + 1) % AMBIENT_TRACKS.length;
+      document.getElementById('activeTrackBadge').textContent =
+        `Track ${appState.trackIndex + 1}: ${AMBIENT_TRACKS[appState.trackIndex].name}`;
+      if (!appState.musicMuted) startAmbientAudio();
+      showToast(`Switched music to "${AMBIENT_TRACKS[appState.trackIndex].name}"`);
+    }
+
+    function syncAmbientAudioUI() {
+      const icon = document.getElementById('ambientMusicIcon');
+      const label = document.getElementById('ambientMusicLabel');
+      const eq = document.getElementById('musicEqBars');
+
+      if (!appState.musicMuted) {
+        icon.className = 'fa-solid fa-volume-high text-emerald-500';
+        label.textContent = 'Ambient Audio: Playing';
+        eq.classList.remove('hidden');
+        eq.classList.add('flex');
+      } else {
+        icon.className = 'fa-solid fa-volume-xmark text-accent';
+        label.textContent = 'Ambient Audio: Muted';
+        eq.classList.add('hidden');
+        eq.classList.remove('flex');
+      }
+    }
+
+    function openProductDetailModal(id, openInVideo = false) {
+      const item = BSG_CATALOG.find(p => p.id === id);
+      if (!item) return;
+
+      appState.activeProduct = item;
+      appState.activeImageIdx = 0;
+      appState.selectedOption = item.options[0];
+
+      document.getElementById('detailCategoryBadge').textContent = item.category;
+      document.getElementById('detailSkuBadge').textContent = item.sku;
+      document.getElementById('detailEditionBadge').classList.toggle('hidden', !item.isPremiere2026);
+      document.getElementById('detailProductTitle').textContent = item.name;
+      document.getElementById('detailRatingText').innerHTML = `<i class="fa-solid fa-star"></i> ${item.rating} (${item.reviews} verified reviews)`;
+      document.getElementById('detailPriceText').textContent = `$${item.price}.00`;
+      document.getElementById('detailComparePrice').textContent = `$${item.comparePrice}.00`;
+      document.getElementById('detailDescription').textContent = item.description;
+      document.getElementById('videoCaptionTitle').textContent = `${item.sku} — ${item.name}`;
+
+      document.getElementById('detailSpecsList').innerHTML = item.specs.map(sp => `
+        <div class="p-2.5 rounded-xl border surface-subtle">
+          <span class="text-[10px] uppercase font-bold text-faint-theme block">${sp.label}</span>
+          <span class="font-bold">${sp.value}</span>
+        </div>
+      `).join('');
+
+      const vid = document.getElementById('pexelsShowcaseVideo');
+      vid.poster = item.images[0];
+      vid.src = item.videoUrl;
+
+      selectGalleryAngle(0);
+      renderOptionButtons();
+      setDetailMediaMode(openInVideo ? 'video' : 'gallery');
+
+      document.getElementById('productDetailModal').classList.remove('hidden');
+    }
+
+    function launchFeaturedVideoProduct() {
+      const sample = BSG_CATALOG[Math.floor(Math.random() * 40)];
+      openProductDetailModal(sample.id, true);
+      startAmbientAudio();
+    }
+
+    function closeProductDetailModal() {
+      document.getElementById('productDetailModal').classList.add('hidden');
+      document.getElementById('pexelsShowcaseVideo').pause();
+      resetImageZoom();
+      stopAmbientAudio();
+    }
+
+    function setDetailMediaMode(mode) {
+      appState.mediaMode = mode;
+      const gStage = document.getElementById('detailGalleryStage');
+      const vStage = document.getElementById('detailVideoStage');
+      const gBtn = document.getElementById('modeGalleryBtn');
+      const vBtn = document.getElementById('modeVideoBtn');
+      const vid = document.getElementById('pexelsShowcaseVideo');
+
+      if (mode === 'video') {
+        gStage.classList.add('hidden');
+        vStage.classList.remove('hidden');
+        vBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold btn-accent transition cursor-pointer';
+        gBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold text-muted-theme hover:opacity-85 transition cursor-pointer';
+        vid.play().catch(() => {});
+      } else {
+        vStage.classList.add('hidden');
+        gStage.classList.remove('hidden');
+        gBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold btn-accent transition cursor-pointer';
+        vBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-extrabold text-muted-theme hover:opacity-85 transition cursor-pointer';
+        vid.pause();
+      }
+    }
+
+    function selectGalleryAngle(idx) {
+      appState.activeImageIdx = idx;
+      resetImageZoom();
+      const item = appState.activeProduct;
+      document.getElementById('detailMainImg').src = item.images[idx];
+      document.getElementById('detailAngleLabel').textContent = ANGLE_TITLES[idx];
+
+      document.getElementById('detailThumbnailsGrid').innerHTML = item.images.map((url, i) => `
+        <button onclick="selectGalleryAngle(${i})"
+                class="relative aspect-square rounded-xl overflow-hidden border-2 transition cursor-pointer ${
+                  i === idx ? 'scale-105 shadow-md' : 'opacity-70 hover:opacity-100 border-transparent'
+                }" style="${i === idx ? 'border-color: var(--accent);' : ''}">
+          <img src="${url}" alt="${ANGLE_TITLES[i]}" class="w-full h-full object-cover" />
+          <span class="absolute bottom-1 left-1 right-1 px-1 py-0.5 rounded bg-black/75 text-white text-[9px] font-bold truncate">
+            ${ANGLE_TITLES[i].split('.')[1]}
+          </span>
+        </button>
+      `).join('');
+    }
+
+    function toggleImageZoom(e) {
+      const stage = document.getElementById('zoomStageContainer');
+      stage.classList.toggle('zoomed');
+      if (stage.classList.contains('zoomed')) panZoomedImage(e);
+      else resetImageZoom();
+    }
+
+    function panZoomedImage(e) {
+      const stage = document.getElementById('zoomStageContainer');
+      if (!stage.classList.contains('zoomed')) return;
+      const rect = stage.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      document.getElementById('detailMainImg').style.transformOrigin = `${x}% ${y}%`;
+    }
+
+    function resetImageZoom() {
+      const stage = document.getElementById('zoomStageContainer');
+      stage.classList.remove('zoomed');
+      document.getElementById('detailMainImg').style.transformOrigin = 'center center';
+    }
+
+    function renderOptionButtons() {
+      const item = appState.activeProduct;
+      document.getElementById('detailOptionsGrid').innerHTML = item.options.map(opt => {
+        const active = appState.selectedOption === opt;
+        return `
+          <button onclick="chooseProductOption('${opt}')"
+                  class="py-2 px-2 rounded-xl text-xs font-extrabold border transition cursor-pointer ${
+                    active ? 'btn-accent border-transparent shadow-xs' : 'surface-subtle hover:opacity-85'
+                  }">${opt}</button>
+        `;
+      }).join('');
+    }
+
+    function chooseProductOption(opt) {
+      appState.selectedOption = opt;
+      renderOptionButtons();
+    }
+
+    /* -------------------------------------------------------------------------
+       6. SHOPPING BAG, STRIPE CARD CHECKOUT & INSTANT RECEIPT
+       ------------------------------------------------------------------------- */
+    function quickAddToBag(id) {
+      const item = BSG_CATALOG.find(p => p.id === id);
+      if (!item) return;
+      pushToBag(item, item.options[0]);
+      showToast(`Added ${item.sku} (${item.name}) to Bag`);
+    }
+
+    function addCurrentProductToBag() {
+      if (!appState.activeProduct) return;
+      pushToBag(appState.activeProduct, appState.selectedOption);
+      showToast(`Added ${appState.activeProduct.sku} (${appState.selectedOption}) to Bag`);
+    }
+
+    function buyCurrentProductWithCard() {
+      if (!appState.activeProduct) return;
+      pushToBag(appState.activeProduct, appState.selectedOption);
+      closeProductDetailModal();
+      openStripeCardModal();
+    }
+
+    function pushToBag(product, option) {
+      const hit = appState.bag.find(b => b.product.id === product.id && b.option === option);
+      if (hit) hit.qty += 1;
+      else appState.bag.push({ product, option, qty: 1 });
+      syncBagUI();
+    }
+
+    function adjustBagQty(idx, delta) {
+      appState.bag[idx].qty += delta;
+      if (appState.bag[idx].qty <= 0) appState.bag.splice(idx, 1);
+      syncBagUI();
+    }
+
+    function applyPromoCode() {
+      const code = document.getElementById('promoCodeInput').value.trim().toUpperCase();
+      if (code === 'BAGAGE10') {
+        appState.promoApplied = true;
+        syncBagUI();
+        showToast('Promo BAGAGE10 applied: 10% VIP discount!');
+      } else {
+        showToast('Try promo code: BAGAGE10');
+      }
+    }
+
+    function calculateTotals() {
+      const subtotal = appState.bag.reduce((acc, b) => acc + b.product.price * b.qty, 0);
+      const discount = appState.promoApplied ? subtotal * 0.10 : 0;
+      const taxedBase = subtotal - discount;
+      const tax = taxedBase * 0.05;
+      const total = taxedBase + tax;
+      const count = appState.bag.reduce((acc, b) => acc + b.qty, 0);
+      return { subtotal, discount, tax, total, count };
+    }
+
+    function syncBagUI() {
+      const { subtotal, discount, tax, total, count } = calculateTotals();
+      document.getElementById('headerCartCount').textContent = count;
+      document.getElementById('drawerBagBadge').textContent = count;
+      document.getElementById('bagSubtotalText').textContent = `$${subtotal.toFixed(2)}`;
+      document.getElementById('bagDiscountText').textContent = `-$${discount.toFixed(2)}`;
+      document.getElementById('discountRow').classList.toggle('hidden', !appState.promoApplied || subtotal === 0);
+      document.getElementById('bagTaxText').textContent = `$${tax.toFixed(2)}`;
+      document.getElementById('bagGrandTotalText').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('checkoutTriggerBtn').disabled = count === 0;
+
+      const listEl = document.getElementById('bagItemsList');
+      if (appState.bag.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-14 space-y-2 text-muted-theme">
+            <i class="fa-solid fa-suitcase text-3xl opacity-40"></i>
+            <p class="text-sm font-bold">Your Bagage shopping bag is empty</p>
+            <p class="text-xs">Browse 5,000 BSG models and add items to check out by card.</p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = appState.bag.map((b, idx) => `
+        <div class="p-3 rounded-2xl border surface-subtle flex items-center gap-3">
+          <img src="${b.product.images[0]}" alt="${b.product.name}" class="w-16 h-16 rounded-xl object-cover" />
+          <div class="flex-1 min-w-0">
+            <span class="text-[10px] font-mono-code font-bold text-accent">${b.product.sku}</span>
+            <p class="text-xs font-extrabold truncate">${b.product.name}</p>
+            <p class="text-[11px] text-muted-theme">${b.option} • $${b.product.price}</p>
+            <div class="flex items-center gap-2 mt-1.5">
+              <button onclick="adjustBagQty(${idx}, -1)" class="w-6 h-6 rounded-lg border surface-card text-xs font-bold cursor-pointer">-</button>
+              <span class="text-xs font-extrabold">${b.qty}</span>
+              <button onclick="adjustBagQty(${idx}, 1)" class="w-6 h-6 rounded-lg border surface-card text-xs font-bold cursor-pointer">+</button>
+            </div>
+          </div>
+          <div class="text-right font-extrabold text-sm">$${(b.product.price * b.qty).toFixed(2)}</div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCartDrawer(show) {
+      document.getElementById('cartDrawerOverlay').classList.toggle('hidden', !show);
+    }
+
+    function openStripeCardModal() {
+      toggleCartDrawer(false);
+      const { total, count } = calculateTotals();
+      document.getElementById('checkoutSummaryCount').textContent = `${count} Item(s)`;
+      document.getElementById('checkoutSummaryTotal').textContent = `$${total.toFixed(2)}`;
+      document.getElementById('confirmChargeText').textContent = `Pay $${total.toFixed(2)} with Card`;
+
+      document.getElementById('cardPaymentStep').classList.remove('hidden');
+      document.getElementById('instantReceiptStep').classList.add('hidden');
+      document.getElementById('stripeCheckoutModal').classList.remove('hidden');
+    }
+
+    function closeStripeCardModal() {
+      document.getElementById('stripeCheckoutModal').classList.add('hidden');
+    }
+
+    function fillStripeTestCard() {
+      document.getElementById('inputCardName').value = 'Afnan Aadi';
+      const numEl = document.getElementById('inputCardNumber');
+      numEl.value = '4242 4242 4242 4242';
+      document.getElementById('inputCardExpiry').value = '08/29';
+      document.getElementById('inputCardCvc').value = '424';
+      document.getElementById('inputShippingAddress').value = '742 Atelier Avenue, Suite 500, New York, NY';
+      syncLiveCardPreview();
+      handleCardNumberMask(numEl);
+      document.getElementById('liveCardExp').textContent = '08/29';
+      showToast('Populated Stripe Visa 4242 test card!');
+    }
+
+    function syncLiveCardPreview() {
+      const val = document.getElementById('inputCardName').value.trim();
+      document.getElementById('liveCardHolder').textContent = val ? val.toUpperCase() : 'ATELIER CLIENT';
+    }
+
+    function handleCardNumberMask(el) {
+      const digits = el.value.replace(/\D/g, '').substring(0, 16);
+      const grouped = digits.replace(/(.{4})/g, '$1 ').trim();
+      el.value = grouped;
+      document.getElementById('liveCardDigits').textContent = grouped || '•••• •••• •••• 4242';
+
+      const icon = document.getElementById('liveCardBrandIcon');
+      if (digits.startsWith('5')) icon.className = 'fa-brands fa-cc-mastercard text-2xl';
+      else if (digits.startsWith('3')) icon.className = 'fa-brands fa-cc-amex text-2xl';
+      else icon.className = 'fa-brands fa-cc-visa text-2xl';
+    }
+
+    function handleExpiryMask(el) {
+      const digits = el.value.replace(/\D/g, '').substring(0, 4);
+      el.value = digits.length >= 3 ? `${digits.slice(0, 2)}/${digits.slice(2)}` : digits;
+      document.getElementById('liveCardExp').textContent = el.value || '08/29';
+    }
+
+    function submitCardOrder(e) {
+      e.preventDefault();
+      const { subtotal, discount, tax, total } = calculateTotals();
+      const digits = document.getElementById('inputCardNumber').value.replace(/\D/g, '');
+      const last4 = digits.slice(-4) || '4242';
+      const orderId = `ORD-BSG-${Math.floor(100000 + Math.random() * 900000)}`;
+      const timestamp = new Date().toLocaleString();
+
+      // Populate Receipt
+      document.getElementById('receiptOrderNumber').textContent = orderId;
+      document.getElementById('receiptTimestamp').textContent = timestamp;
+      document.getElementById('receiptCardMask').textContent = `•••• ${last4}`;
+      document.getElementById('receiptFinalTotal').textContent = `$${total.toFixed(2)}`;
+
+      document.getElementById('receiptLineItems').innerHTML = appState.bag.map(b => `
+        <div class="flex justify-between">
+          <span><strong>${b.product.sku}</strong> — ${b.product.name} (${b.option}) × ${b.qty}</span>
+          <span class="font-bold">$${(b.product.price * b.qty).toFixed(2)}</span>
+        </div>
+      `).join('') + `
+        <div class="pt-2 border-t text-[11px] text-muted-theme flex justify-between" style="border-color: var(--border-color);">
+          <span>Subtotal: $${subtotal.toFixed(2)} | Discount: -$${discount.toFixed(2)} | Tax: $${tax.toFixed(2)}</span>
+          <span>Shipping: FREE</span>
+        </div>
+      `;
+
+      // Save to Order History
+      appState.orders.unshift({ orderId, timestamp, last4, total, items: [...appState.bag] });
+      const badge = document.getElementById('orderHistoryBadge');
+      badge.textContent = appState.orders.length;
+      badge.classList.remove('hidden');
+
+      // Reset Bag
+      appState.bag = [];
+      appState.promoApplied = false;
+      syncBagUI();
+
+      document.getElementById('cardPaymentStep').classList.add('hidden');
+      document.getElementById('instantReceiptStep').classList.remove('hidden');
+      showToast(`Order ${orderId} paid by card!`);
+    }
+
+    function openOrdersModal() {
+      const body = document.getElementById('ordersHistoryBody');
+      if (appState.orders.length === 0) {
+        body.innerHTML = `<p class="text-center py-10 text-muted-theme">No card orders placed yet in this session.</p>`;
+      } else {
+        body.innerHTML = appState.orders.map(o => `
+          <div class="p-4 rounded-2xl border surface-subtle space-y-1.5">
+            <div class="flex justify-between font-mono-code font-bold">
+              <span class="text-accent">${o.orderId}</span>
+              <span>$${o.total.toFixed(2)} (•••• ${o.last4})</span>
+            </div>
+            <p class="text-[11px] text-muted-theme">${o.timestamp} • ${o.items.length} line item(s)</p>
+          </div>
+        `).join('');
+      }
+      document.getElementById('ordersHistoryModal').classList.remove('hidden');
+    }
+
+    function closeOrdersModal() {
+      document.getElementById('ordersHistoryModal').classList.add('hidden');
+    }
+
+    /* -------------------------------------------------------------------------
+       7. FULL-STACK REPO CODE & GIT PUSH EXPLORER
+       ------------------------------------------------------------------------- */
+    const REPO_SNIPPETS = {
+      git: `# 1. Initialize Git & Push Bagage (BSG-5000) to GitHub Repositories
+git init
+git add .
+git commit -m "feat: Bagage BSG-5000 full-stack app with 5 themes, 50/page pagination, Pexels gallery & Stripe card checkout"
+git branch -M main
+
+# Push to primary Bagage repository:
+git remote add origin https://github.com/afnanaadi003-dev/bagage.git
+git push -u origin main
+
+# Also mirror/push to E-Bay repository:
+git remote add ebay https://github.com/afnanaadi003-dev/E-Bay.git
+git push -u ebay main`,
+
+      prisma: `// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql" // or "sqlite" for local zero-config
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id           Int      @id @default(autoincrement())
+  sku          String   @unique // BSG-0001 through BSG-5000
+  name         String
+  category     String   // Leather | Cades / Sneakers | Sponse / Sports | Formal & Office
+  price        Float
+  comparePrice Float
+  rating       Float    @default(4.8)
+  images       String[] // 5 Pexels high-res URLs
+  videoUrl     String   // Pexels auto-playing showcase video URL
+  description  String
+  createdAt    DateTime @default(now())
+}
+
+model Order {
+  id          String   @id @default(cuid())
+  orderNumber String   @unique
+  cardLast4   String
+  totalAmount Float
+  status      String   @default("PAID")
+  itemsJson   String
+  createdAt   DateTime @default(now())
+}`,
+
+      seed: `// prisma/seed.ts — Populate all 5,000 BSG items (npm run seed)
+import { PrismaClient } from '@prisma/client';
+const prisma = new PrismaClient();
+
+const CATEGORIES = ['Leather', 'Cades / Sneakers', 'Sponse / Sports', 'Formal & Office'];
+
+async function main() {
+  console.log('Seeding 5,000 Bagage (BSG-5000) models...');
+  const records = Array.from({ length: 5000 }, (_, idx) => {
+    const id = idx + 1;
+    const category = CATEGORIES[idx % CATEGORIES.length];
+    const sku = \`BSG-\${String(id).padStart(4, '0')}\`;
+    return {
+      sku,
+      name: \`Atelier \${category} Edition Mk.\${10 + (id % 90)}\`,
+      category,
+      price: 120 + ((id * 19) % 350),
+      comparePrice: 160 + ((id * 23) % 420),
+      images: [
+        'https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg',
+        'https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg',
+        'https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg',
+        'https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg',
+        'https://images.pexels.com/photos/1204464/pexels-photo-1204464.jpeg'
+      ],
+      videoUrl: 'https://videos.pexels.com/video-files/4440954/4440954-uhd_2560_1440_25fps.mp4',
+      description: \`Flagship \${sku} crafted for the Bagage BSG-5000 collection.\`
+    };
+  });
+
+  await prisma.product.createMany({ data: records, skipDuplicates: true });
+  console.log('Seeded 5,000 BSG items successfully!');
+}
+main().finally(() => prisma.$disconnect());`,
+
+      stripe: `// app/api/checkout/route.ts — Stripe Card Checkout & Receipt Endpoint
+import { NextResponse } from 'next/server';
+import Stripe from 'stripe';
+
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: '2024-06-20' });
+
+export async function POST(req: Request) {
+  const { items, customerEmail } = await req.json();
+
+  const session = await stripe.checkout.sessions.create({
+    payment_method_types: ['card'],
+    mode: 'payment',
+    customer_email: customerEmail,
+    line_items: items.map((item: any) => ({
+      price_data: {
+        currency: 'usd',
+        product_data: { name: \`\${item.sku} — \${item.name}\`, images: [item.image] },
+        unit_amount: Math.round(item.price * 100),
+      },
+      quantity: item.qty,
+    })),
+    success_url: \`\${process.env.NEXT_PUBLIC_APP_URL}/checkout/success?session_id={CHECKOUT_SESSION_ID}\`,
+    cancel_url: \`\${process.env.NEXT_PUBLIC_APP_URL}/cart\`,
+  });
+
+  return NextResponse.json({ id: session.id, url: session.url });
+}`,
+
+      env: `# .env.example
+DATABASE_URL="postgresql://user:password@localhost:5432/bagage_bsg5000"
+PEXELS_API_KEY="your_pexels_api_key_here"
+STRIPE_SECRET_KEY="sk_test_your_stripe_secret_key"
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY="pk_test_your_stripe_publishable_key"
+NEXT_PUBLIC_APP_URL="http://localhost:3000"
+
+# README.md Quickstart
+# 1. npm install
+# 2. npx prisma migrate dev --name init
+# 3. npm run seed   # Populates BSG-0001 to BSG-5000
+# 4. npm run dev    # Launches Bagage storefront on :3000`
+    };
+
+    let currentRepoTab = 'git';
+    function openDevRepoModal() {
+      showRepoFile('git');
+      document.getElementById('devRepoModal').classList.remove('hidden');
+    }
+    function closeDevRepoModal() {
+      document.getElementById('devRepoModal').classList.add('hidden');
+    }
+    function showRepoFile(key) {
+      currentRepoTab = key;
+      document.getElementById('repoCodeViewer').textContent = REPO_SNIPPETS[key];
+      document.querySelectorAll('.repo-tab').forEach(btn => {
+        const active = btn.id === `repoTab-${key}`;
+        btn.className = active
+          ? 'repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold btn-accent cursor-pointer'
+          : 'repo-tab px-3 py-1.5 rounded-xl text-xs font-extrabold surface-subtle border cursor-pointer';
+      });
+    }
+    function copyActiveRepoCode() {
+      const ta = document.createElement('textarea');
+      ta.value = REPO_SNIPPETS[currentRepoTab];
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('Copied file/commands to clipboard!');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastNotification');
+      document.getElementById('toastText').textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._bagageToast);
+      window._bagageToast = setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    /* -------------------------------------------------------------------------
+       8. BOOTSTRAP APPLICATION
+       ------------------------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      setStoreTheme(appState.theme);
+      renderCategoryUI();
+      applyCatalogFilters();
+      syncBagUI();
+    });
+  </script>
+</body>
+</html>
